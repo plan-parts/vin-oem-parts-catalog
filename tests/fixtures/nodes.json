@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "data": {
+    "session_id": "3f2a9c1e-5b7d-4e8a-9c0f-1a2b3c4d5e6f",
+    "state": "ready",
+    "node_ids": [
+      "12796"
+    ],
+    "new_nodes": 1,
+    "cached": true,
+    "lifetime": {
+      "created_at": "2026-11-27T12:49:37+03:00",
+      "expires_at": "2026-11-27T15:49:37+03:00",
+      "expires_in": 10797,
+      "max_expires_at": "2026-11-28T12:49:37+03:00",
+      "age": 3,
+      "extends_by": 10800,
+      "max_age": 86400
+    },
+    "status_url": "/api/v1/oem/sessions/3f2a9c1e-5b7d-4e8a-9c0f-1a2b3c4d5e6f"
+  }
+}

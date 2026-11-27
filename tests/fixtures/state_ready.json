@@ -1,0 +1,359 @@
+{
+  "success": true,
+  "data": {
+    "lifetime": {
+      "created_at": "2026-11-27T12:49:37+03:00",
+      "expires_at": "2026-11-27T15:49:37+03:00",
+      "expires_in": 10797,
+      "max_expires_at": "2026-11-28T12:49:37+03:00",
+      "age": 3,
+      "extends_by": 10800,
+      "max_age": 86400
+    },
+    "session_id": "3f2a9c1e-5b7d-4e8a-9c0f-1a2b3c4d5e6f",
+    "vin": "JTDKB20U883408205",
+    "example": true,
+    "modifications": [
+      {
+        "id": "TOYOTA00",
+        "name": "PRIUS",
+        "catalog": "TOYOTA00",
+        "details": [
+          {
+            "key": "description",
+            "value": "NHW20",
+            "label": "Model"
+          },
+          {
+            "key": "model",
+            "value": "NHW20L-AHEEBW",
+            "label": "Model code"
+          },
+          {
+            "key": "steering",
+            "label": "Steering",
+            "value": "LEFT-HAND DRIVE VEHICLES"
+          },
+          {
+            "key": "engine",
+            "label": "Engine",
+            "value": "(1NZFXE) 1500CC 16-VALVE DOHC EFI"
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "EUROPE"
+          }
+        ],
+        "brand": "TOYOTA",
+        "index": 0,
+        "display_name": "PRIUS NHW20L-AHEEBW · LEFT-HAND DRIVE VEHICLES · EUROPE"
+      },
+      {
+        "id": "TOYOTA00",
+        "name": "PRIUS",
+        "catalog": "TOYOTA00",
+        "details": [
+          {
+            "key": "description",
+            "value": "NHW20",
+            "label": "Model"
+          },
+          {
+            "key": "model",
+            "value": "NHW20R-AHEEBQ",
+            "label": "Model code"
+          },
+          {
+            "key": "steering",
+            "label": "Steering",
+            "value": "RIGHT-HAND DRIVE VEHICLES"
+          },
+          {
+            "key": "engine",
+            "label": "Engine",
+            "value": "(1NZFXE) 1500CC 16-VALVE DOHC EFI"
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "AUSTRALIA"
+          }
+        ],
+        "brand": "TOYOTA",
+        "index": 1,
+        "display_name": "PRIUS NHW20R-AHEEBQ · RIGHT-HAND DRIVE VEHICLES · AUSTRALIA"
+      },
+      {
+        "id": "TOYOTA00",
+        "name": "PRIUS",
+        "catalog": "TOYOTA00",
+        "details": [
+          {
+            "key": "description",
+            "value": "NHW20",
+            "label": "Model"
+          },
+          {
+            "key": "model",
+            "value": "NHW20R-AHEEBW",
+            "label": "Model code"
+          },
+          {
+            "key": "steering",
+            "label": "Steering",
+            "value": "RIGHT-HAND DRIVE VEHICLES"
+          },
+          {
+            "key": "engine",
+            "label": "Engine",
+            "value": "(1NZFXE) 1500CC 16-VALVE DOHC EFI"
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "EUROPE"
+          }
+        ],
+        "brand": "TOYOTA",
+        "index": 2,
+        "display_name": "PRIUS NHW20R-AHEEBW · RIGHT-HAND DRIVE VEHICLES · EUROPE"
+      },
+      {
+        "id": "TOYOTA00",
+        "name": "PRIUS",
+        "catalog": "TOYOTA00",
+        "details": [
+          {
+            "key": "description",
+            "value": "NHW20",
+            "label": "Model"
+          },
+          {
+            "key": "model",
+            "value": "NHW20L-AHEEBA",
+            "label": "Model code"
+          },
+          {
+            "key": "engine",
+            "label": "Engine",
+            "value": "(1NZFXE) 1500CC 16-VALVE DOHC EFI"
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "UNITED STATES OF AMERICA"
+          }
+        ],
+        "brand": "TOYOTA",
+        "index": 3,
+        "display_name": "PRIUS NHW20L-AHEEBA · UNITED STATES OF AMERICA"
+      },
+      {
+        "id": "TOYOTA00",
+        "name": "PRIUS",
+        "catalog": "TOYOTA00",
+        "details": [
+          {
+            "key": "description",
+            "value": "NHW20",
+            "label": "Model"
+          },
+          {
+            "key": "model",
+            "value": "NHW20L-AHEEBK",
+            "label": "Model code"
+          },
+          {
+            "key": "engine",
+            "label": "Engine",
+            "value": "(1NZFXE) 1500CC 16-VALVE DOHC EFI"
+          },
+          {
+            "key": "market",
+            "label": "Market",
+            "value": "CANADA"
+          }
+        ],
+        "brand": "TOYOTA",
+        "index": 4,
+        "display_name": "PRIUS NHW20L-AHEEBK · CANADA"
+      }
+    ],
+    "selected_index": 0,
+    "opened_modifications": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "selected_mod": {
+      "id": "TOYOTA00",
+      "name": "PRIUS",
+      "catalog": "TOYOTA00",
+      "details": [
+        {
+          "key": "description",
+          "value": "NHW20",
+          "label": "Model"
+        },
+        {
+          "key": "model",
+          "value": "NHW20L-AHEEBW",
+          "label": "Model code"
+        },
+        {
+          "key": "steering",
+          "label": "Steering",
+          "value": "LEFT-HAND DRIVE VEHICLES"
+        },
+        {
+          "key": "engine",
+          "label": "Engine",
+          "value": "(1NZFXE) 1500CC 16-VALVE DOHC EFI"
+        },
+        {
+          "key": "market",
+          "label": "Market",
+          "value": "EUROPE"
+        }
+      ],
+      "brand": "TOYOTA",
+      "index": 0,
+      "display_name": "PRIUS NHW20L-AHEEBW · LEFT-HAND DRIVE VEHICLES · EUROPE"
+    },
+    "tree": [
+      {
+        "id": "10441",
+        "name": "Interior trim",
+        "parent_name": "",
+        "has_diagram": false,
+        "children": [
+          {
+            "id": "12797",
+            "name": "Luggage compartment / cargo area",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12796",
+            "name": "Glove box",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12792",
+            "name": "Floor mats",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "10830",
+            "name": "Components",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12806",
+            "name": "Trim",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "13098",
+            "name": "Instrument panel",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12790",
+            "name": "Ashtray",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12789",
+            "name": "Armrest",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12791",
+            "name": "Window regulator",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12795",
+            "name": "Window regulator with upper/lower drive",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12794",
+            "name": "Handles",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "10773",
+            "name": "Seats",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "12798",
+            "name": "Sun visor",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          },
+          {
+            "id": "13104",
+            "name": "Center console",
+            "parent_name": "Interior trim",
+            "has_diagram": true,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "10500",
+        "name": "Final drive",
+        "parent_name": "",
+        "has_diagram": false,
+        "children": [
+          {
+            "id": "10515",
+            "name": "Differential",
+            "parent_name": "Final drive",
+            "has_diagram": true,
+            "children": []
+          }
+        ]
+      }
+    ],
+    "loaded_nodes": {
+      "12796": {
+        "name": "Glove box",
+        "parts_count": 30,
+        "groups_count": 1
+      }
+    },
+    "state": "ready",
+    "lang": "en"
+  }
+}

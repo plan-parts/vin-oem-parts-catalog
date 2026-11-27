@@ -1,0 +1,54 @@
+{
+    "name": "plan-parts/vin-oem-parts-catalog",
+    "description": "Laravel package for the plan.parts OEM parts catalog: identify a vehicle by VIN, browse its assemblies and exploded diagrams with clickable hotspots, and find the original (OEM) part numbers. API client plus a ready web catalog.",
+    "keywords": ["laravel", "vin", "vin-decoder", "oem", "oem-parts", "epc", "parts-catalog", "exploded-diagram", "auto-parts", "spare-parts"],
+    "homepage": "https://plan.parts",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "plan-parts",
+            "email": "help@plan.parts",
+            "homepage": "https://plan.parts"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/http": "^11.0|^12.0|^13.0",
+        "illuminate/routing": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "illuminate/view": "^11.0|^12.0|^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0|^11.0",
+        "phpunit/phpunit": "^11.0|^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "PlanParts\\VinOemCatalog\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "PlanParts\\VinOemCatalog\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --testsuite default",
+        "test-live": "phpunit --testsuite live"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "PlanParts\\VinOemCatalog\\VinOemPartsCatalogServiceProvider"
+            ],
+            "aliases": {
+                "OemCatalog": "PlanParts\\VinOemCatalog\\Facades\\OemCatalog"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

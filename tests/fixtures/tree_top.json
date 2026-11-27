@@ -1,0 +1,262 @@
+{
+  "success": true,
+  "data": {
+    "session_id": "3f2a9c1e-5b7d-4e8a-9c0f-1a2b3c4d5e6f",
+    "lifetime": {
+      "created_at": "2026-11-27T12:49:37+03:00",
+      "expires_at": "2026-11-27T15:49:37+03:00",
+      "expires_in": 10799,
+      "max_expires_at": "2026-11-28T12:49:37+03:00",
+      "age": 1,
+      "extends_by": 10800,
+      "max_age": 86400
+    },
+    "state": "tree_ready",
+    "selected_index": 0,
+    "node": null,
+    "path": [],
+    "nodes": [
+      {
+        "id": "10441",
+        "name": "Interior trim",
+        "has_children": true,
+        "children_count": 14,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10500",
+        "name": "Final drive",
+        "has_children": true,
+        "children_count": 1,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10102",
+        "name": "Engine",
+        "has_children": true,
+        "children_count": 13,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10119",
+        "name": "Service / inspection / care parts",
+        "has_children": true,
+        "children_count": 2,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10435",
+        "name": "Comfort features",
+        "has_children": true,
+        "children_count": 7,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10785",
+        "name": "Lock",
+        "has_children": true,
+        "children_count": 7,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10439",
+        "name": "Information / communication system",
+        "has_children": true,
+        "children_count": 5,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "13199",
+        "name": "Wheels / tires",
+        "has_children": true,
+        "children_count": 3,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10833",
+        "name": "Components",
+        "has_children": true,
+        "children_count": 3,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10343",
+        "name": "Air conditioning",
+        "has_children": true,
+        "children_count": 8,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10338",
+        "name": "Transmission",
+        "has_children": true,
+        "children_count": 2,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10101",
+        "name": "Body",
+        "has_children": true,
+        "children_count": 12,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10341",
+        "name": "Heating / ventilation",
+        "has_children": true,
+        "children_count": 6,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10111",
+        "name": "Suspension / damping",
+        "has_children": true,
+        "children_count": 4,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10113",
+        "name": "Axle suspension / suspension system / wheels",
+        "has_children": true,
+        "children_count": 7,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10354",
+        "name": "Fuel mixture preparation",
+        "has_children": true,
+        "children_count": 2,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10114",
+        "name": "Wheel drive",
+        "has_children": true,
+        "children_count": 3,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10116",
+        "name": "Belt drive",
+        "has_children": true,
+        "children_count": 3,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10112",
+        "name": "Steering",
+        "has_children": true,
+        "children_count": 7,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10517",
+        "name": "Safety system",
+        "has_children": true,
+        "children_count": 3,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10104",
+        "name": "Exhaust system",
+        "has_children": true,
+        "children_count": 6,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10108",
+        "name": "Ignition / glow system",
+        "has_children": true,
+        "children_count": 4,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10107",
+        "name": "Cooling system",
+        "has_children": true,
+        "children_count": 7,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10118",
+        "name": "Window cleaning system",
+        "has_children": true,
+        "children_count": 8,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10442",
+        "name": "Headlamp cleaning system",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "10314",
+        "name": "Fuel supply system",
+        "has_children": true,
+        "children_count": 8,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10150",
+        "name": "Clutch system / attachments",
+        "has_children": true,
+        "children_count": 4,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10106",
+        "name": "Brake system",
+        "has_children": true,
+        "children_count": 12,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10105",
+        "name": "Filter",
+        "has_children": true,
+        "children_count": 4,
+        "has_diagram": false,
+        "loaded": false
+      },
+      {
+        "id": "10110",
+        "name": "Electrical system",
+        "has_children": true,
+        "children_count": 16,
+        "has_diagram": false,
+        "loaded": false
+      }
+    ],
+    "lang": "en"
+  }
+}

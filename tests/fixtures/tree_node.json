@@ -1,0 +1,146 @@
+{
+  "success": true,
+  "data": {
+    "session_id": "3f2a9c1e-5b7d-4e8a-9c0f-1a2b3c4d5e6f",
+    "lifetime": {
+      "created_at": "2026-11-27T12:49:37+03:00",
+      "expires_at": "2026-11-27T15:49:37+03:00",
+      "expires_in": 10798,
+      "max_expires_at": "2026-11-28T12:49:37+03:00",
+      "age": 2,
+      "extends_by": 10800,
+      "max_age": 86400
+    },
+    "state": "tree_ready",
+    "selected_index": 0,
+    "node": {
+      "id": "10441",
+      "name": "Interior trim",
+      "has_children": true,
+      "children_count": 14,
+      "has_diagram": false,
+      "loaded": false
+    },
+    "path": [
+      {
+        "id": "10441",
+        "name": "Interior trim"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "12797",
+        "name": "Luggage compartment / cargo area",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12796",
+        "name": "Glove box",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12792",
+        "name": "Floor mats",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "10830",
+        "name": "Components",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12806",
+        "name": "Trim",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "13098",
+        "name": "Instrument panel",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12790",
+        "name": "Ashtray",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12789",
+        "name": "Armrest",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12791",
+        "name": "Window regulator",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12795",
+        "name": "Window regulator with upper/lower drive",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12794",
+        "name": "Handles",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "10773",
+        "name": "Seats",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "12798",
+        "name": "Sun visor",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      },
+      {
+        "id": "13104",
+        "name": "Center console",
+        "has_children": false,
+        "children_count": 0,
+        "has_diagram": true,
+        "loaded": false
+      }
+    ],
+    "lang": "en"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "error": {
+    "code": "INVALID_PARAMETERS",
+    "message": "Load end nodes only (has_children = false): 10441 (has sub-nodes: open it with GET …/tree?node_id=10441)"
+  }
+}

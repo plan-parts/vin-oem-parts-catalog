@@ -1,0 +1,9 @@
+{
+  "success": false,
+  "error": {
+    "code": "UNAUTHENTICATED",
+    "message": "Missing or invalid API key. Send it as \"Authorization: Bearer <key>\".",
+    "docs": "https://plan.parts/docs"
+  },
+  "message": "Unauthenticated."
+}

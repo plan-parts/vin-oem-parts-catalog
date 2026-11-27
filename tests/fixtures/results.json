@@ -1,0 +1,518 @@
+{
+  "success": true,
+  "data": {
+    "lifetime": {
+      "created_at": "2026-11-27T12:49:37+03:00",
+      "expires_at": "2026-11-27T15:49:37+03:00",
+      "expires_in": 10797,
+      "max_expires_at": "2026-11-28T12:49:37+03:00",
+      "age": 3,
+      "extends_by": 10800,
+      "max_age": 86400
+    },
+    "session_id": "3f2a9c1e-5b7d-4e8a-9c0f-1a2b3c4d5e6f",
+    "vin": "JTDKB20U883408205",
+    "example": true,
+    "state": "ready",
+    "nodes": [
+      {
+        "node_id": "12796",
+        "name": "Glove box",
+        "parts_count": 30,
+        "groups_count": 1,
+        "groups": [
+          {
+            "id": "109182",
+            "code": "5501",
+            "name": "INSTRUMENT PANEL & GLOVE COMPARTMENT",
+            "parts": [
+              {
+                "pos": "55054",
+                "article": "5505412010",
+                "name": "Glove box retainer (subassembly)",
+                "note": "NHW20",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1167,
+                    "y1": 718,
+                    "x2": 1223,
+                    "y2": 740
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55349A",
+                "article": "5534947020",
+                "name": "Instrument panel pad",
+                "note": "NHW20..LHD",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 298,
+                    "y1": 822,
+                    "x2": 365,
+                    "y2": 844
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55414A",
+                "article": "5541447020",
+                "name": "Instrument panel trim",
+                "note": "NHW20..LHD",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 501,
+                    "y1": 651,
+                    "x2": 568,
+                    "y2": 673
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55432B",
+                "article": "5543247030B0",
+                "name": "Lower instrument panel trim",
+                "note": "NHW20..LHD MD.GRAY,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1384,
+                    "y1": 948,
+                    "x2": 1451,
+                    "y2": 969
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55432B",
+                "article": "5543247030E0",
+                "name": "Lower instrument panel trim",
+                "note": "NHW20..LHD GREGE,TRIM4#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1384,
+                    "y1": 948,
+                    "x2": 1451,
+                    "y2": 969
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55503B",
+                "article": "5895960060",
+                "name": "Glove box bumper",
+                "note": "NHW20",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 285,
+                    "y1": 492,
+                    "x2": 353,
+                    "y2": 513
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55510A",
+                "article": "9054105020",
+                "name": "Glove box lid bumper",
+                "note": "NHW20",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 761,
+                    "y1": 709,
+                    "x2": 828,
+                    "y2": 730
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55510A",
+                "article": "9054105080",
+                "name": "Glove box lid bumper",
+                "note": "NHW20",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 761,
+                    "y1": 709,
+                    "x2": 828,
+                    "y2": 730
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55511",
+                "article": "5551147020E0",
+                "name": "Glove box lid",
+                "note": "NHW20..LHD DK.BROWN,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 32,
+                    "y1": 581,
+                    "x2": 89,
+                    "y2": 603
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55511",
+                "article": "5551147060C0",
+                "name": "Glove box lid",
+                "note": "NHW20..LHD BLACK,TRIM1#,4#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 32,
+                    "y1": 581,
+                    "x2": 89,
+                    "y2": 603
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55548A",
+                "article": "5554847010",
+                "name": "Instrument panel plug",
+                "note": "NHW20",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 407,
+                    "y1": 810,
+                    "x2": 474,
+                    "y2": 831
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55550",
+                "article": "5555047040E2",
+                "name": "Glove box lid (assembly)",
+                "note": "NHW20..LHD DK.BROWN & MD.GRAY,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 631,
+                    "y1": 703,
+                    "x2": 688,
+                    "y2": 724
+                  }
+                ],
+                "match": true
+              },
+              {
+                "pos": "55550",
+                "article": "5555047060C0",
+                "name": "Glove box lid (assembly)",
+                "note": "NHW20..LHD BLACK,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 631,
+                    "y1": 703,
+                    "x2": 688,
+                    "y2": 724
+                  }
+                ],
+                "match": true
+              },
+              {
+                "pos": "55550",
+                "article": "5555047061C0",
+                "name": "Glove box lid (assembly)",
+                "note": "NHW20..LHD BLACK,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 631,
+                    "y1": 703,
+                    "x2": 688,
+                    "y2": 724
+                  }
+                ],
+                "match": true
+              },
+              {
+                "pos": "55550",
+                "article": "5555047062C0",
+                "name": "Glove box lid (assembly)",
+                "note": "NHW20..LHD BLACK,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 631,
+                    "y1": 703,
+                    "x2": 688,
+                    "y2": 724
+                  }
+                ],
+                "match": true
+              },
+              {
+                "pos": "55550",
+                "article": "5555047062C1",
+                "name": "Glove box lid (assembly)",
+                "note": "NHW20..LHD BLACK,TRIM4#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 631,
+                    "y1": 703,
+                    "x2": 688,
+                    "y2": 724
+                  }
+                ],
+                "match": true
+              },
+              {
+                "pos": "55560A",
+                "article": "5556047020E0",
+                "name": "Glove box lid lock (assembly)",
+                "note": "NHW20..LHD DK.BROWN,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 386,
+                    "y1": 969,
+                    "x2": 453,
+                    "y2": 991
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55560A",
+                "article": "5556047040C0",
+                "name": "Glove box lid lock (assembly)",
+                "note": "NHW20..LHD BLACK,TRIM1#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 386,
+                    "y1": 969,
+                    "x2": 453,
+                    "y2": 991
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55560A",
+                "article": "5556047041C0",
+                "name": "Glove box lid lock (assembly)",
+                "note": "NHW20..LHD BLACK,TRIM1#,4#",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 386,
+                    "y1": 969,
+                    "x2": 453,
+                    "y2": 991
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55569",
+                "article": "5556947020",
+                "name": "Glove box latch cover",
+                "note": "NHW20..LHD",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1098,
+                    "y1": 491,
+                    "x2": 1154,
+                    "y2": 512
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55569",
+                "article": "5556947021",
+                "name": "Glove box latch cover",
+                "note": "NHW20..LHD",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1098,
+                    "y1": 491,
+                    "x2": 1154,
+                    "y2": 512
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55590",
+                "article": "5559047020",
+                "name": "Glove box latch plate (assembly)",
+                "note": "NHW20..LHD",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 761,
+                    "y1": 658,
+                    "x2": 817,
+                    "y2": 679
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55606",
+                "article": "5560747020",
+                "name": "Lower instrument panel trim, No. 1 (in subassembly)",
+                "note": "NHW20..LHD",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1121,
+                    "y1": 920,
+                    "x2": 1177,
+                    "y2": 941
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "55660",
+                "article": "5566047020",
+                "name": "Instrument panel vent grille No. 2",
+                "note": "NHW20..LHD",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1387,
+                    "y1": 678,
+                    "x2": 1444,
+                    "y2": 700
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "5541932020",
+                "article": "5541932020",
+                "name": "",
+                "note": "",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1421,
+                    "y1": 231,
+                    "x2": 1533,
+                    "y2": 251
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "9046710203",
+                "article": "9046710203",
+                "name": "",
+                "note": "",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1421,
+                    "y1": 40,
+                    "x2": 1533,
+                    "y2": 60
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "9046712080",
+                "article": "9046712080",
+                "name": "",
+                "note": "",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1421,
+                    "y1": 193,
+                    "x2": 1533,
+                    "y2": 213
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "9054105080",
+                "article": "9054105080",
+                "name": "",
+                "note": "",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1421,
+                    "y1": 154,
+                    "x2": 1533,
+                    "y2": 174
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "9356855014",
+                "article": "9356855014",
+                "name": "",
+                "note": "",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1421,
+                    "y1": 78,
+                    "x2": 1533,
+                    "y2": 98
+                  }
+                ],
+                "match": false
+              },
+              {
+                "pos": "9356855016",
+                "article": "9356855016",
+                "name": "",
+                "note": "",
+                "qty": "",
+                "areas": [
+                  {
+                    "x1": 1421,
+                    "y1": 116,
+                    "x2": 1533,
+                    "y2": 136
+                  }
+                ],
+                "match": false
+              }
+            ],
+            "children": [],
+            "image_url": "https://cdn.plan.parts/api/v1/oem/media/tb36Y51ppxq8Cgz9flYwOOPalBeAsxcoHmFIFsK2ECVdfFJCMAtlRh_wrUhwCQkfnFwdCY3JT-Z9HR3DYk_iXWVWo8j5zSBOs-9-X0MQl7A.gif"
+          }
+        ]
+      }
+    ],
+    "lang": "en"
+  }
+}

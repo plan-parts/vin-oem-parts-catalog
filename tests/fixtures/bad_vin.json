@@ -1,0 +1,7 @@
+{
+  "success": false,
+  "error": {
+    "code": "INSUFFICIENT_TOKENS",
+    "message": "Insufficient tokens. Balance: 0, required: 200"
+  }
+}
