@@ -14,10 +14,10 @@ jobs:
           - { php: '8.4', laravel: '13.*', testbench: '11.*' }
     name: PHP ${{ matrix.php }} · Laravel ${{ matrix.laravel }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: shivammathur/setup-php@v2
         with:
-          php: ${{ matrix.php }}
+          php-version: ${{ matrix.php }}
           coverage: none
       - name: Install
         run: |
@@ -25,4 +25,10 @@ jobs:
           composer require "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" --dev --no-update --no-interaction
           composer update --prefer-dist --no-interaction --no-progress
       - name: Test
-        run: vendor/bin/phpunit --testsuite default
+        run: |
+          php -v | head -1
+          if vendor/bin/phpunit --testsuite default --colors=never > phpunit.log 2>&1; then cat phpunit.log; exit 0; fi
+          cat phpunit.log
+          msg=$(tail -c 3000 phpunit.log | python3 -c "import sys; print(sys.stdin.read().replace('%', '%25').replace('\r', '').replace('\n', '%0A'))")
+          echo "::error title=phpunit::${msg}"
+          exit 1
